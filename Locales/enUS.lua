@@ -1008,6 +1008,7 @@ L["Items changed for WoW: Forever are hidden by the game until it has shown them
 L["Back"] = true
 L["to go back!"] = true
 L["Adds %s and its materials to the Shopping List tab."] = true
+L["Adds the materials for %s to the Shopping List tab, under its name."] = true
 L["On your list: %d"] = true
 L["On shopping list: %dx %s"] = true
 L["Add another  ·  %d on list"] = true
