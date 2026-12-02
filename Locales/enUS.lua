@@ -1387,8 +1387,8 @@ L["given by the master looter, no rolls"] = true
 L["looted with no roll"] = true
 
 -- UI/RunPage.lua
-L["This run"] = true
 L["No run in progress"] = true
+L["This run"] = true
 L["Last run"] = true
 L["By boss"] = true
 L["Rolls"] = true
@@ -1399,6 +1399,7 @@ L["Started %s"] = true
 L["%d players"] = true
 L["1 player"] = true
 L["%d of %d bosses"] = true
+L["%d of %d"] = true
 L["%d drops"] = true
 L["1 drop"] = true
 L["%d min"] = true
@@ -1412,6 +1413,7 @@ L["nothing Uncommon or better"] = true
 L["Won by %s"] = true
 L["Master looter"] = true
 L["ML"] = true
+L["DE"] = true
 L["No roll"] = true
 L["Took"] = true
 L["Everyone passed"] = true
@@ -1426,8 +1428,7 @@ L["Players %d-%d of %d"] = true
 L["Item"] = true
 L["Next"] = true
 L["%s winner"] = true
-L["— not offered a roll"] = true
-L["DE Disenchant, ML master looter"] = true
+L["not offered a roll"] = true
 L["Totals"] = true
 L["%s won %d"] = true
 L["Same copy all along"] = true
@@ -1441,8 +1442,6 @@ L["you released at %s and ran back at %s"] = true
 L["you left at %s and came back at %s"] = true
 L["you logged out at %s and came back at %s"] = true
 L["tracking was off from %s to %s"] = true
-L["DE"] = true
-L["%d of %d"] = true
 
 -- UI/RunTracker.lua
 L["%d/%d Bosses Killed"] = true
