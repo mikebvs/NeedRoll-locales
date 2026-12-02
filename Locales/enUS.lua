@@ -261,6 +261,10 @@ L["Plate"] = true
 L["Misc"] = true
 L["Rank %d"] = true
 
+-- Core/RunValue.lua
+L["Everything"] = true
+L["Coin, junk and BoP"] = true
+
 -- Core/Runs.lua
 L["New run started in %s."] = true
 L["The next dungeon or raid you enter starts a new run."] = true
@@ -1438,6 +1442,20 @@ L["Taken as the same copy (back within %d hours)"] = true
 L["Closed: the game said it was reset"] = true
 L["Closed: a new run was started"] = true
 L["%d trips out"] = true
+L["Value %s"] = true
+L["Coin %s"] = true
+L["Vendor %s"] = true
+L["Auction %s"] = true
+L["Worth %s"] = true
+L["Run value"] = true
+L["Looted coin"] = true
+L["Items at vendor price"] = true
+L["Items at auction price (Auctionator)"] = true
+L["%d of %d items priced"] = true
+L["Total"] = true
+L["The total takes each item at its auction price where Auctionator has one, else at its vendor price."] = true
+L["Value counts: %s"] = true
+L["With Auctionator installed, items get their auction prices too."] = true
 L["you released at %s and ran back at %s"] = true
 L["you left at %s and came back at %s"] = true
 L["you logged out at %s and came back at %s"] = true
@@ -1517,6 +1535,9 @@ L["A short card as each boss dies"] = true
 L["Kill card position"] = true
 L["Move"] = true
 L["Move shows a card to drag where you want it"] = true
+L["Coin and the worth of your loot, with Auctionator's prices"] = true
+L["Value counts"] = true
+L["Coin, junk and BoP skips tradeable loot"] = true
 L["Map in dungeons"] = true
 L["Game"] = true
 L["Whether the world map shows NeedRoll's map inside a dungeon"] = true
