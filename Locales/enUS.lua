@@ -1488,6 +1488,7 @@ L["Dock to the left of the objectives"] = true
 L["Beside your objectives, level with their top"] = true
 L["Dock above the objectives"] = true
 L["On top of your objectives"] = true
+L["A small map of this place to find your way, its levels a click apart"] = true
 L["No room for the run's progress there, so it shows on its own."] = true
 L["No room above your objectives, so the run's progress stays at their left."] = true
 
