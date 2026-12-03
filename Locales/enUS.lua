@@ -918,6 +918,7 @@ L["quest %s"] = true
 L["Quest: %s"] = true
 L["Found in"] = true
 L["Crafted: %s"] = true
+L["Click to open this quest chain"] = true
 L["Click to open its source"] = true
 L["Inside the dungeon"] = true
 L["Click to pin the entrance on your map"] = true
@@ -1671,6 +1672,8 @@ L["Save"] = true
 -- UI/TierSets.lua
 L["%d set"] = true
 L["%d sets"] = true
+L["Upgraded by doing the Lord Valthalak quest chain"] = true
+L["Acquired by the Lord Valthalak quest chain"] = true
 L["Set bonuses"] = true
 L["Remove from wishlist"] = true
 L["Wishlist the set"] = true
