@@ -756,6 +756,14 @@ L["Leads to %s in %s"] = true
 L["The goal"] = true
 L["Step %d of %d"] = true
 
+-- UI/GameSettings.lua
+L["On"] = true
+L["Shown"] = true
+L["Game language"] = true
+L["Language"] = true
+L["One module always stays on"] = true
+L["Modules"] = true
+
 -- UI/Hotfixes.lua
 L["Copied. Paste it in your browser."] = true
 L["Click the address and press Ctrl+C to copy it."] = true
@@ -1526,10 +1534,8 @@ L["UI scale"] = true
 L["Normal"] = true
 L["Large"] = true
 L["Minimap button"] = true
-L["Shown"] = true
 L["Hidden"] = true
 L["Run tracking"] = true
-L["On"] = true
 L["Bosses, drops and rolls in dungeons and raids"] = true
 L["Run progress on screen"] = true
 L["Bosses down, over your objectives or under the minimap"] = true
@@ -1574,13 +1580,10 @@ L["Press any button to bind/Escape to exit"] = true
 L["Not set"] = true
 L["Click, then press a key to open and close NeedRoll with it. Right-click to clear it."] = true
 L["Also in the game's Key Bindings, under AddOns."] = true
-L["Game language"] = true
-L["Language"] = true
+L["NeedRoll's own text (labels, buttons, notes, tooltips) changes. Names from the game (items, places, creatures, quests) stay in the game's language."] = true
 L["NeedRoll switches to the new language after the interface reloads."] = true
 L["Reload now"] = true
-L["NeedRoll's own text (labels, buttons, notes, tooltips) changes. Names from the game (items, places, creatures, quests) stay in the game's language."] = true
 L["Also: /nr style  ·  /nr text  ·  /nr minimap"] = true
-L["Modules"] = true
 L["Each module is a tab. One turned off is hidden and not loaded."] = true
 L["NeedRoll on Discord"] = true
 L["Report a bug or a translation mistake, or suggest a feature. Press Ctrl+C to copy the invite, then paste it in your browser."] = true
@@ -1589,7 +1592,6 @@ L["Saved for every character on this account."] = true
 L["Blizzard's WoW: Forever hotfixes, in short. Ones Blizzard takes back stay, struck through."] = true
 L["Also: /nr hotfixes"] = true
 L["Needs %s"] = true
-L["One module always stays on"] = true
 
 -- UI/Shopping.lua
 L["Wanted"] = true
