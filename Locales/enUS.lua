@@ -1493,6 +1493,8 @@ L["Bosses, drops and everyone's rolls, saved on this character. Open it from the
 L["Killed %s"] = true
 L["Not killed yet"] = true
 L["Click for loot"] = true
+L["+%d %s"] = true
+L["-%d %s"] = true
 L["Pop out"] = true
 L["Show it on its own, where you drag it"] = true
 L["Dock to objectives"] = true
@@ -1550,6 +1552,8 @@ L["Move shows a card to drag where you want it"] = true
 L["Coin and the worth of your loot, with Auctionator's prices"] = true
 L["Value counts"] = true
 L["Coin, junk and BoP skips tradeable loot"] = true
+L["Run reputation"] = true
+L["Reputation gained in each run, faction by faction"] = true
 L["Map in dungeons"] = true
 L["Game"] = true
 L["Whether the world map shows NeedRoll's map inside a dungeon"] = true
