@@ -1407,6 +1407,12 @@ L["No runs of this kind saved."] = true
 L["No drops recorded in this run."] = true
 L["given by the master looter, no rolls"] = true
 L["looted with no roll"] = true
+L["Boss drops"] = true
+L["BoEs"] = true
+L["No drops match."] = true
+L["No drops from %s."] = true
+L["Click to show only its loot"] = true
+L["Click to show every drop"] = true
 
 -- UI/RunPage.lua
 L["No run in progress"] = true
