@@ -4,7 +4,7 @@
 -- the English text (as listed in enUS.lua) on the left:
 --     L["Shopping List"] = "..."
 -- A phrase left out shows in English.
--- First drafts written by machine (2026-10-14, 2026-10-19, 2026-10-22, 2026-11-04, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-10, 2026-11-11, 2026-11-16, 2026-11-17, 2026-11-19, 2026-11-23, 2026-12-03); corrections are welcome.
+-- First drafts written by machine (2026-10-14, 2026-10-19, 2026-10-22, 2026-11-04, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-10, 2026-11-11, 2026-11-16, 2026-11-17, 2026-11-19, 2026-11-23, 2026-12-03, 2026-12-05); corrections are welcome.
 local _, ns = ...
 local L = ns.Phrases("zhCN")
 if not L then return end
@@ -1759,3 +1759,19 @@ L["you won %s"] = "你赢得了%s"
 L["not offered a roll"] = "未获掷骰机会"
 L["Run progress position"] = "首领进度位置"
 L["Drag the line under the minimap to move it"] = "拖动小地图下方的进度条来移动它"
+L["Runs"] = "副本记录"
+L["Click to see these runs"] = "点击查看这些记录"
+L["All places"] = "所有地点"
+L["All dungeons"] = "所有地下城"
+L["All raids"] = "所有团队副本"
+L["Boss drops"] = "首领掉落"
+L["BoEs"] = "装备后绑定"
+L["No drops match."] = "没有符合的掉落。"
+L["No drops from %s."] = "%s没有掉落。"
+L["Click to show only its loot"] = "点击只显示其掉落"
+L["Click to show every drop"] = "点击显示全部掉落"
+L["+%d %s"] = "+%d %s"
+L["-%d %s"] = "-%d %s"
+L["Run reputation"] = "副本声望"
+L["Reputation gained in each run, faction by faction"] = "每次副本获得的声望，按阵营列出"
+L["As group leader with Run tracking on, it also tells your group when you reset instances."] = "当你是队长且副本记录开启时，重置副本时也会通知队伍。"

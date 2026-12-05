@@ -4,7 +4,7 @@
 -- the English text (as listed in enUS.lua) on the left:
 --     L["Shopping List"] = "..."
 -- A phrase left out shows in English.
--- First drafts written by machine (2026-10-14, 2026-10-19, 2026-10-22, 2026-11-04, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-10, 2026-11-11, 2026-11-16, 2026-11-17, 2026-11-19, 2026-11-23, 2026-12-03); corrections are welcome.
+-- First drafts written by machine (2026-10-14, 2026-10-19, 2026-10-22, 2026-11-04, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-10, 2026-11-11, 2026-11-16, 2026-11-17, 2026-11-19, 2026-11-23, 2026-12-03, 2026-12-05); corrections are welcome.
 local _, ns = ...
 local L = ns.Phrases("ruRU")
 if not L then return end
@@ -1759,3 +1759,19 @@ L["you won %s"] = "вы выиграли %s"
 L["not offered a roll"] = "розыгрыш не предлагался"
 L["Run progress position"] = "Положение прогресса забега"
 L["Drag the line under the minimap to move it"] = "Перетащите полосу под миникартой, чтобы сдвинуть её"
+L["Runs"] = "Забеги"
+L["Click to see these runs"] = "Нажмите, чтобы увидеть эти забеги"
+L["All places"] = "Все места"
+L["All dungeons"] = "Все подземелья"
+L["All raids"] = "Все рейды"
+L["Boss drops"] = "Добыча с боссов"
+L["BoEs"] = "Становится персональным при надевании"
+L["No drops match."] = "Нет подходящей добычи."
+L["No drops from %s."] = "Нет добычи с %s."
+L["Click to show only its loot"] = "Нажмите, чтобы показать только его добычу"
+L["Click to show every drop"] = "Нажмите, чтобы показать всю добычу"
+L["+%d %s"] = "+%d %s"
+L["-%d %s"] = "-%d %s"
+L["Run reputation"] = "Репутация за забег"
+L["Reputation gained in each run, faction by faction"] = "Репутация за каждый забег по фракциям"
+L["As group leader with Run tracking on, it also tells your group when you reset instances."] = "Если вы лидер группы и отслеживание забегов включено, он также сообщает группе о сбросе подземелий."

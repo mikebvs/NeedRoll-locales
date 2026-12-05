@@ -4,7 +4,7 @@
 -- the English text (as listed in enUS.lua) on the left:
 --     L["Shopping List"] = "..."
 -- A phrase left out shows in English.
--- First drafts written by machine (2026-10-14, 2026-10-19, 2026-10-22, 2026-11-04, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-10, 2026-11-11, 2026-11-16, 2026-11-17, 2026-11-19, 2026-11-23, 2026-12-03); corrections are welcome.
+-- First drafts written by machine (2026-10-14, 2026-10-19, 2026-10-22, 2026-11-04, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-10, 2026-11-11, 2026-11-16, 2026-11-17, 2026-11-19, 2026-11-23, 2026-12-03, 2026-12-05); corrections are welcome.
 local _, ns = ...
 local L = ns.Phrases("koKR")
 if not L then return end
@@ -1759,3 +1759,19 @@ L["you won %s"] = "내 획득: %s"
 L["not offered a roll"] = "주사위 기회 없음"
 L["Run progress position"] = "공략 진행 위치"
 L["Drag the line under the minimap to move it"] = "미니맵 아래 줄을 끌어 옮기세요"
+L["Runs"] = "공략"
+L["Click to see these runs"] = "클릭하여 이 공략 보기"
+L["All places"] = "모든 장소"
+L["All dungeons"] = "모든 던전"
+L["All raids"] = "모든 공격대"
+L["Boss drops"] = "우두머리 전리품"
+L["BoEs"] = "착용 시 귀속"
+L["No drops match."] = "일치하는 전리품이 없습니다."
+L["No drops from %s."] = "%s의 전리품이 없습니다."
+L["Click to show only its loot"] = "클릭하여 이 전리품만 보기"
+L["Click to show every drop"] = "클릭하여 모든 전리품 보기"
+L["+%d %s"] = "+%d %s"
+L["-%d %s"] = "-%d %s"
+L["Run reputation"] = "공략 평판"
+L["Reputation gained in each run, faction by faction"] = "공략마다 얻은 평판 (진영별)"
+L["As group leader with Run tracking on, it also tells your group when you reset instances."] = "공략 기록이 켜져 있고 파티장이면, 인스턴스를 초기화할 때 파티에도 알립니다."
