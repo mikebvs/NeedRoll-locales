@@ -4,7 +4,7 @@
 -- the English text (as listed in enUS.lua) on the left:
 --     L["Shopping List"] = "..."
 -- A phrase left out shows in English.
--- First drafts written by machine (2026-10-14, 2026-10-19, 2026-10-22, 2026-11-04, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-10, 2026-11-11, 2026-11-16, 2026-11-17, 2026-11-19, 2026-11-23, 2026-12-03); corrections are welcome.
+-- First drafts written by machine (2026-10-14, 2026-10-19, 2026-10-22, 2026-11-04, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-10, 2026-11-11, 2026-11-16, 2026-11-17, 2026-11-19, 2026-11-23, 2026-12-03, 2026-12-05); corrections are welcome.
 local _, ns = ...
 local L = ns.Phrases("itIT")
 if not L then return end
@@ -1759,3 +1759,19 @@ L["you won %s"] = "hai vinto %s"
 L["not offered a roll"] = "nessun tiro offerto"
 L["Run progress position"] = "Posizione del progresso della run"
 L["Drag the line under the minimap to move it"] = "Trascina la barra sotto la minimappa per spostarla"
+L["Runs"] = "Run"
+L["Click to see these runs"] = "Clicca per vedere queste run"
+L["All places"] = "Tutti i luoghi"
+L["All dungeons"] = "Tutte le spedizioni"
+L["All raids"] = "Tutte le incursioni"
+L["Boss drops"] = "Bottino dei boss"
+L["BoEs"] = "Vincolati all'equipaggiamento"
+L["No drops match."] = "Nessun bottino corrisponde."
+L["No drops from %s."] = "Nessun bottino da %s."
+L["Click to show only its loot"] = "Clicca per mostrare solo il suo bottino"
+L["Click to show every drop"] = "Clicca per mostrare tutto il bottino"
+L["+%d %s"] = "+%d %s"
+L["-%d %s"] = "-%d %s"
+L["Run reputation"] = "Reputazione della run"
+L["Reputation gained in each run, faction by faction"] = "Reputazione ottenuta in ogni run, fazione per fazione"
+L["As group leader with Run tracking on, it also tells your group when you reset instances."] = "Da capogruppo con il tracciamento delle run attivo, avvisa anche il gruppo quando reimposti le istanze."

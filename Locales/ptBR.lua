@@ -4,7 +4,7 @@
 -- the English text (as listed in enUS.lua) on the left:
 --     L["Shopping List"] = "..."
 -- A phrase left out shows in English.
--- First drafts written by machine (2026-10-14, 2026-10-19, 2026-10-22, 2026-11-04, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-10, 2026-11-11, 2026-11-16, 2026-11-17, 2026-11-19, 2026-11-23, 2026-12-03); corrections are welcome.
+-- First drafts written by machine (2026-10-14, 2026-10-19, 2026-10-22, 2026-11-04, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-10, 2026-11-11, 2026-11-16, 2026-11-17, 2026-11-19, 2026-11-23, 2026-12-03, 2026-12-05); corrections are welcome.
 local _, ns = ...
 local L = ns.Phrases("ptBR")
 if not L then return end
@@ -1759,3 +1759,19 @@ L["you won %s"] = "você ganhou %s"
 L["not offered a roll"] = "disputa não oferecida"
 L["Run progress position"] = "Posição do progresso da incursão"
 L["Drag the line under the minimap to move it"] = "Arraste a barra sob o minimapa para movê-la"
+L["Runs"] = "Incursões"
+L["Click to see these runs"] = "Clique para ver estas incursões"
+L["All places"] = "Todos os lugares"
+L["All dungeons"] = "Todas as masmorras"
+L["All raids"] = "Todas as raides"
+L["Boss drops"] = "Saques de chefes"
+L["BoEs"] = "Vinculados ao equipar"
+L["No drops match."] = "Nenhum saque corresponde."
+L["No drops from %s."] = "Nenhum saque de %s."
+L["Click to show only its loot"] = "Clique para mostrar só o saque dele"
+L["Click to show every drop"] = "Clique para mostrar todos os saques"
+L["+%d %s"] = "+%d %s"
+L["-%d %s"] = "-%d %s"
+L["Run reputation"] = "Reputação da incursão"
+L["Reputation gained in each run, faction by faction"] = "Reputação ganha em cada incursão, facção por facção"
+L["As group leader with Run tracking on, it also tells your group when you reset instances."] = "Como líder do grupo com o registro de incursões ativo, também avisa o grupo quando você reinicia instâncias."
