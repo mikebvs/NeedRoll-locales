@@ -767,7 +767,7 @@ L["Modules"] = true
 -- UI/Hotfixes.lua
 L["Copied. Paste it in your browser."] = true
 L["Click the address and press Ctrl+C to copy it."] = true
-L["Game hotfixes"] = true
+L["Forever Patch Notes"] = true
 L["Blizzard's WoW: Forever hotfix list, in short. Last checked %s."] = true
 L["Removed from Blizzard's list on %s"] = true
 
@@ -1608,6 +1608,7 @@ L["NeedRoll on Discord"] = true
 L["Report a bug or a translation mistake, or suggest a feature. Press Ctrl+C to copy the invite, then paste it in your browser."] = true
 L["Report bugs and translation mistakes, or suggest a feature."] = true
 L["Saved for every character on this account."] = true
+L["View Forever Patch Notes"] = true
 L["Blizzard's WoW: Forever hotfixes, in short. Ones Blizzard takes back stay, struck through."] = true
 L["Also: /nr hotfixes"] = true
 L["Needs %s"] = true
