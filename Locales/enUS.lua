@@ -980,6 +980,7 @@ L["Jewelry and Trinkets"] = true
 L["All drops"] = true
 L["Click to show it"] = true
 L["Click to see this boss on the map"] = true
+L["Rewards: %s x%d"] = true
 L["Greying out items your class can't use. Click to hide them."] = true
 L["Hiding items your class can't use. Click to show them again."] = true
 L["Click to grey out items your class can't use, and again to hide them."] = true
