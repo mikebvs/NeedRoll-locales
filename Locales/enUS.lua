@@ -217,6 +217,7 @@ L["Twin Emperors"] = true
 L["The Lost Dwarves"] = true
 L["Jarien and Sothos"] = true
 L["Secret Safe"] = true
+L["Unknown Source"] = true
 L["Broken Trap"] = true
 L["KILL ON SIGHT"] = true
 L["WANTED"] = true
