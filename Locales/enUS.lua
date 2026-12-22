@@ -37,6 +37,9 @@ L["Only books you haven't handed in and don't hold in your bags or bank. Click o
 L["Portals on the world map"] = true
 L["Marks the portals to other cities and zones"] = true
 L["Both sides' portals, on the zone map each stands in. Click one to pin it on your map."] = true
+L["Dungeon entrances on the world map"] = true
+L["Marks every dungeon and raid entrance"] = true
+L["On the zone map each entrance is in. Click one to open that dungeon in NeedRoll."] = true
 L["Professions"] = true
 L["Recipes, materials and where to learn them"] = true
 L["Professions Icons"] = true
