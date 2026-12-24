@@ -70,6 +70,9 @@ L["Only books you haven't handed in and don't hold in your bags or bank. Click o
 L["Portals on the world map"] = "세계 지도의 차원문"
 L["Marks the portals to other cities and zones"] = "다른 도시와 지역으로 가는 차원문을 표시"
 L["Both sides' portals, on the zone map each stands in. Click one to pin it on your map."] = "양 진영의 차원문을 각 차원문이 있는 지역 지도에 표시합니다. 클릭하면 지도에 핀으로 표시합니다."
+L["Dungeon entrances on the world map"] = "세계 지도의 던전 입구"
+L["Marks every dungeon and raid entrance"] = "모든 던전과 공격대 입구를 표시"
+L["On the zone map each entrance is in. Click one to open it in NeedRoll."] = "각 입구가 있는 지역 지도에 표시합니다. 클릭하면 NeedRoll에서 열립니다."
 
 -- Core/Names.lua
 L["%s: Graveyard"] = "%s: 묘지"

@@ -70,6 +70,9 @@ L["Only books you haven't handed in and don't hold in your bags or bank. Click o
 L["Portals on the world map"] = "Portails sur la carte du monde"
 L["Marks the portals to other cities and zones"] = "Indique les portails vers d'autres villes et zones"
 L["Both sides' portals, on the zone map each stands in. Click one to pin it on your map."] = "Les portails des deux camps, sur la carte de la zone où se trouve chacun. Cliquez sur l'un d'eux pour le marquer sur votre carte."
+L["Dungeon entrances on the world map"] = "Entrées des donjons sur la carte du monde"
+L["Marks every dungeon and raid entrance"] = "Indique chaque entrée de donjon et de raid"
+L["On the zone map each entrance is in. Click one to open it in NeedRoll."] = "Sur la carte de la zone où se trouve chaque entrée. Cliquez sur l'une d'elles pour l'ouvrir dans NeedRoll."
 
 -- Core/Names.lua
 L["%s: Graveyard"] = "%s : Cimetière"
