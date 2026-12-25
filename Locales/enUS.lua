@@ -67,6 +67,9 @@ L["NeedRoll's text switches to %s after a /reload."] = true
 L["NeedRoll's text follows the game's language after a /reload."] = true
 L["Languages: %s, or game."] = true
 L["Window size and position reset."] = true
+L["Run progress position reset."] = true
+L["The run's progress shows on your screen."] = true
+L["The run's progress shows on your screen once you're inside a dungeon or raid."] = true
 L["Toggle NeedRoll"] = true
 L["Click to browse loot."] = true
 
