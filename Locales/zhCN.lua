@@ -70,6 +70,9 @@ L["Only books you haven't handed in and don't hold in your bags or bank. Click o
 L["Portals on the world map"] = "世界地图上的传送门"
 L["Marks the portals to other cities and zones"] = "标记通往其他城市和地区的传送门"
 L["Both sides' portals, on the zone map each stands in. Click one to pin it on your map."] = "双方阵营的传送门，显示在各自所在地区的地图上。点击一个即可在你的地图上标记它。"
+L["Dungeon entrances on the world map"] = "世界地图上的地下城入口"
+L["Marks every dungeon and raid entrance"] = "标记所有地下城和团队副本入口"
+L["On the zone map each entrance is in. Click one to open it in NeedRoll."] = "显示在各入口所在地区的地图上。点击一个即可在NeedRoll中打开。"
 
 -- Core/Names.lua
 L["%s: Graveyard"] = "%s：墓地"
