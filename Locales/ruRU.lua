@@ -73,6 +73,9 @@ L["Both sides' portals, on the zone map each stands in. Click one to pin it on y
 L["Dungeon entrances on the world map"] = "Входы в подземелья на карте мира"
 L["Marks every dungeon and raid entrance"] = "Отмечает все входы в подземелья и рейды"
 L["On the zone map each entrance is in. Click one to open it in NeedRoll."] = "На карте зоны, где находится каждый вход. Нажмите на вход, чтобы открыть его в NeedRoll."
+L["Run progress position reset."] = "Положение прогресса забега сброшено."
+L["The run's progress shows on your screen."] = "Прогресс забега показан на экране."
+L["The run's progress shows on your screen once you're inside a dungeon or raid."] = "Прогресс забега появится на экране, когда вы окажетесь в подземелье или рейде."
 
 -- Core/Names.lua
 L["%s: Graveyard"] = "%s: Кладбище"

@@ -73,6 +73,9 @@ L["Both sides' portals, on the zone map each stands in. Click one to pin it on y
 L["Dungeon entrances on the world map"] = "世界地图上的地下城入口"
 L["Marks every dungeon and raid entrance"] = "标记所有地下城和团队副本入口"
 L["On the zone map each entrance is in. Click one to open it in NeedRoll."] = "显示在各入口所在地区的地图上。点击一个即可在NeedRoll中打开。"
+L["Run progress position reset."] = "首领进度位置已重置。"
+L["The run's progress shows on your screen."] = "首领进度会显示在你的屏幕上。"
+L["The run's progress shows on your screen once you're inside a dungeon or raid."] = "进入地下城或团队副本后，首领进度会显示在你的屏幕上。"
 
 -- Core/Names.lua
 L["%s: Graveyard"] = "%s：墓地"
