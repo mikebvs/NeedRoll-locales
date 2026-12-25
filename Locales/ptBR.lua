@@ -73,6 +73,9 @@ L["Both sides' portals, on the zone map each stands in. Click one to pin it on y
 L["Dungeon entrances on the world map"] = "Entradas de masmorras no mapa-múndi"
 L["Marks every dungeon and raid entrance"] = "Marca todas as entradas de masmorras e raides"
 L["On the zone map each entrance is in. Click one to open it in NeedRoll."] = "No mapa da zona onde cada entrada fica. Clique em uma para abri-la no NeedRoll."
+L["Run progress position reset."] = "Posição do progresso da incursão redefinida."
+L["The run's progress shows on your screen."] = "O progresso da incursão aparece na sua tela."
+L["The run's progress shows on your screen once you're inside a dungeon or raid."] = "O progresso da incursão aparecerá na sua tela quando você estiver dentro de uma masmorra ou raide."
 
 -- Core/Names.lua
 L["%s: Graveyard"] = "%s: Cemitério"

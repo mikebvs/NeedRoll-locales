@@ -73,6 +73,9 @@ L["Both sides' portals, on the zone map each stands in. Click one to pin it on y
 L["Dungeon entrances on the world map"] = "세계 지도의 던전 입구"
 L["Marks every dungeon and raid entrance"] = "모든 던전과 공격대 입구를 표시"
 L["On the zone map each entrance is in. Click one to open it in NeedRoll."] = "각 입구가 있는 지역 지도에 표시합니다. 클릭하면 NeedRoll에서 열립니다."
+L["Run progress position reset."] = "공략 진행 위치를 초기화했습니다."
+L["The run's progress shows on your screen."] = "공략 진행이 화면에 표시됩니다."
+L["The run's progress shows on your screen once you're inside a dungeon or raid."] = "던전이나 공격대에 들어가면 공략 진행이 화면에 표시됩니다."
 
 -- Core/Names.lua
 L["%s: Graveyard"] = "%s: 묘지"
