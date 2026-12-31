@@ -895,6 +895,7 @@ L["Armor"] = true
 L["Accessories"] = true
 L["Consumables"] = true
 L["Miscellaneous"] = true
+L["Seasonal"] = true
 L["Requires Level %d"] = true
 L["and %d more"] = true
 L["Click to open its overview"] = true
