@@ -150,6 +150,8 @@ L["Other Sets"] = true
 L["Scourge Invasion"] = true
 L["Tabards"] = true
 L["Tier Sets"] = true
+L["Classic Tier Sets"] = true
+L["Season 1"] = true
 L["World Epics"] = true
 L["Zul'Gurub Sets"] = true
 L["Trinkets"] = true
@@ -865,6 +867,7 @@ L["Library Books"] = true
 
 -- UI/Lists.lua
 L["Classic Raids"] = true
+L["Classic Sets"] = true
 L["Not met"] = true
 L["Instances"] = true
 L["(%d players)"] = true
