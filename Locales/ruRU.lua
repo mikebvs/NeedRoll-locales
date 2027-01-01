@@ -267,6 +267,8 @@ L["Misc"] = "Разное"
 L["Rank %d"] = "Ранг %d"
 L["Everything"] = "Всё"
 L["Coin, junk and BoP"] = "Монеты, хлам и BoP"
+L["Classic Tier Sets"] = "Классические комплекты рейдов"
+L["Season 1"] = "Сезон 1"
 
 -- Core/Talents.lua
 L["Talent plan"] = "План талантов"
@@ -425,6 +427,33 @@ L["You need to click the fireplace at his location in Ruins of Lordaeron and sur
 L["Summoned by using %s in the Chamber of Summoning which can be acquired from the quest %s or by killing %s, %s, or %s in Scholomance to have them drop the blood if you have already completed the quest."] = "Призывается с помощью %s в Зале призыва. Можно получить за задание %s или, если вы уже его выполнили, убив %s, %s или %s в Некроситете: с них выпадает кровь."
 L["Can be parry hasted"] = "Парирование ускоряет его атаки"
 L["Poisons"] = "Яды"
+L["You must resurrect %s after defeating her and she will escort you to the encounter."] = "После победы нужно воскресить %s, и она проводит вас к битве."
+
+-- Data/FactionGuides.lua
+L["Unlocking Remaining Barrow Deeps Bosses"] = "Как открыть остальных боссов Курганных глубин"
+L["Only the first five bosses of The Barrow Deeps are open at first. A locked door bars the way to {boss:THE_BARROW_DEEPS:RAVUS_AND_DARLISSA}, {boss:THE_BARROW_DEEPS:DELLYNAR_SONGWOOD}, {boss:THE_BARROW_DEEPS:SONYA_DARKHALLOW} and {boss:THE_BARROW_DEEPS:UMBRINOTH}, and the {item:277136:Brooch of the Wardens} opens it."] = "Сначала открыты только первые пять боссов Курганных глубин. Запертая дверь преграждает путь к {boss:THE_BARROW_DEEPS:RAVUS_AND_DARLISSA}, {boss:THE_BARROW_DEEPS:DELLYNAR_SONGWOOD}, {boss:THE_BARROW_DEEPS:SONYA_DARKHALLOW} и {boss:THE_BARROW_DEEPS:UMBRINOTH}, а открывает её {item:277136:Brooch of the Wardens}."
+L["What you need"] = "Что понадобится"
+L["{money:2000000} for the {item:277153:Intricate Filigree}"] = "{money:2000000} за {item:277153:Intricate Filigree}"
+L["1. Reach Honored with The Watchers"] = "1. Заслужите уважение у Наблюдателей"
+L["You start at Neutral, 9,000 reputation short of Honored. Each of the first five bosses gives 700 reputation, and the raid's trash gives reputation until you reach Friendly."] = "Вы начинаете с равнодушия, в 9000 очков репутации от уважения. Каждый из первых пяти боссов даёт 700 очков репутации, а обычные противники рейда дают репутацию, пока вы не достигнете дружелюбия."
+L["Trash can also drop the {item:275985:Unsullied Owl Statuette}. Hand it in to The Watchers for 1,500 reputation."] = "Обычные противники также могут оставить {item:275985:Unsullied Owl Statuette}. Сдайте её Наблюдателям за 1500 очков репутации."
+L["{quest:97267:Unsullied Owl Statuette}, which you can only complete once"] = "{quest:97267:Unsullied Owl Statuette}, задание можно выполнить только один раз"
+L["2. Collect a shard from each of the first five bosses"] = "2. Добудьте осколок у каждого из первых пяти боссов"
+L["{boss:THE_BARROW_DEEPS:CHILLHOWL} drops the {item:277172:Corrupted Chillhowl Shard}."] = "С босса {boss:THE_BARROW_DEEPS:CHILLHOWL} падает {item:277172:Corrupted Chillhowl Shard}."
+L["{boss:THE_BARROW_DEEPS:KHALITH_THE_DREADSPINNER} drops the {item:277174:Corrupted Dreadspinner Shard}."] = "С босса {boss:THE_BARROW_DEEPS:KHALITH_THE_DREADSPINNER} падает {item:277174:Corrupted Dreadspinner Shard}."
+L["{boss:THE_BARROW_DEEPS:AMETHRAX} drops the {item:277179:Corrupted Amethrax Shard}."] = "С босса {boss:THE_BARROW_DEEPS:AMETHRAX} падает {item:277179:Corrupted Amethrax Shard}."
+L["{boss:THE_BARROW_DEEPS:ELDER_TANGLECLAW} drops the {item:277175:Corrupted Tangleclaw Shard}."] = "С босса {boss:THE_BARROW_DEEPS:ELDER_TANGLECLAW} падает {item:277175:Corrupted Tangleclaw Shard}."
+L["{boss:THE_BARROW_DEEPS:WELL_OF_SORROW} drops the {item:277178:Corrupted Sorrowful Shard}."] = "С босса {boss:THE_BARROW_DEEPS:WELL_OF_SORROW} падает {item:277178:Corrupted Sorrowful Shard}."
+L["3. Combine the shards"] = "3. Соедините осколки"
+L["With all five shards in your bags, combine them into the {item:277154:Corrupted Gemstone}. It starts the quest {quest:96265:Secret of the Barrow Deeps}."] = "Когда все пять осколков будут в сумках, соедините их в {item:277154:Corrupted Gemstone}. Он начинает задание {quest:96265:Secret of the Barrow Deeps}."
+L["4. Buy the Intricate Filigree and gather the reagents"] = "4. Купите узорную филигрань и соберите реагенты"
+L["At Honored, {npc:266861:Nelanna Keeneye}, The Watchers' quartermaster outside the Barrow Deeps in Winterspring, sells the {item:277153:Intricate Filigree} for {money:2000000}."] = "При уважении {npc:266861:Nelanna Keeneye}, интендант Наблюдателей у входа в Курганные глубины в Зимних Ключах, продаёт {item:277153:Intricate Filigree} за {money:2000000}."
+L["The second quest also asks for 2 {item:12360:Arcanite Bar} and a {item:16203:Greater Eternal Essence}."] = "Второе задание также требует 2 {item:12360:Arcanite Bar} и {item:16203:Greater Eternal Essence}."
+L["5. Forge the Brooch of the Wardens"] = "5. Выкуйте брошь Хранителей"
+L["Take the Corrupted Gemstone to {npc:268606:Thera Duskwhisper} in Winterspring. Her three quests end with the {item:277136:Brooch of the Wardens}, the key to the locked door. They give no reputation."] = "Отнесите осквернённый самоцвет {npc:268606:Thera Duskwhisper} в Зимние Ключи. Её три задания заканчиваются получением {item:277136:Brooch of the Wardens}, ключа от запертой двери. Репутацию они не дают."
+L["{quest:96265:Secret of the Barrow Deeps}: bring Thera the Corrupted Gemstone"] = "{quest:96265:Secret of the Barrow Deeps}: отнесите Тере осквернённый самоцвет"
+L["{quest:96266:Secret of the Barrow Deeps}: bring her the Filigree and reagents"] = "{quest:96266:Secret of the Barrow Deeps}: принесите ей филигрань и реагенты"
+L["{quest:97252:Secret of the Barrow Deeps}: take the Brooch of the Wardens"] = "{quest:97252:Secret of the Barrow Deeps}: получите брошь Хранителей"
 
 -- Data/LibraryBooks.lua
 L["Mage Tower"] = "Башня магов"
@@ -837,6 +866,10 @@ L["None"] = "Нет"
 L["%d/%d complete"] = "%d/%d готово"
 L["1 quest  ·  %d complete"] = "1 задание  ·  выполнено: %d"
 L["%d quests  ·  %d complete"] = "Заданий: %d  ·  выполнено: %d"
+L["Classic Sets"] = "Классические комплекты"
+L["Classic Reputations"] = "Классическая репутация"
+L["PvE"] = "PvE"
+L["Trade skills"] = "Профессии"
 
 -- UI/LootGrid.lua
 L["Begins Quest"] = "Начинает задание"
@@ -959,6 +992,7 @@ L["Click to show its loot"] = "Нажмите, чтобы показать до�
 L["Related Quests"] = "Связанные задания"
 L["How to summon"] = "Как призвать"
 L["How to summon (spoiler)"] = "Как призвать (спойлер)"
+L["Seasonal"] = "Сезонное"
 
 -- UI/MageScrolls.lua
 L["Scrolls"] = "Свитки"
@@ -1188,6 +1222,8 @@ L["Alliance only"] = "Только Альянс"
 L["Horde only"] = "Только Орда"
 L["%s attunement"] = "Допуск: %s"
 L["Click to see the %s attunement"] = "Нажмите, чтобы открыть допуск: %s"
+L["%s with %s"] = "%s: %s"
+L["Not yet"] = "Ещё нет"
 
 -- UI/Poisons.lua
 L["Skill-ups"] = "Повышают навык"
