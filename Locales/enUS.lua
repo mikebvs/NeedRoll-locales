@@ -436,6 +436,7 @@ L["a weapon of your choice"] = true
 L["By opening all the coffers in the Black Vault behind %s."] = true
 L["Use the %s at the summoning circle in the Dalaran Sewers. It's looted from %s, right next to %s."] = true
 L["You need to click the fireplace at his location in Ruins of Lordaeron and survive the waves of enemies before he engages you."] = true
+L["You must resurrect %s after defeating her and she will escort you to the encounter."] = true
 L["Summoned by using %s in the Chamber of Summoning which can be acquired from the quest %s or by killing %s, %s, or %s in Scholomance to have them drop the blood if you have already completed the quest."] = true
 L["Can be parry hasted"] = true
 L["Poisons"] = true
